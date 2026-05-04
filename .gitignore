@@ -1,0 +1,11 @@
+node_modules
+dist
+.vite
+cypress/videos
+cypress/screenshots
+cypress/downloads
+.DS_Store
+*.log
+cypress-demo-guide.md
+cypress-vs-playwright.md
+DEMO-SCRIPT.md

@@ -1,0 +1,12 @@
+[
+  { "id": 1, "name": "Whole Milk", "category": "Dairy", "price": 2.99, "stock": 24 },
+  { "id": 2, "name": "Greek Yogurt", "category": "Dairy", "price": 3.49, "stock": 18 },
+  { "id": 3, "name": "Cheddar Cheese", "category": "Dairy", "price": 5.20, "stock": 12 },
+  { "id": 4, "name": "Sourdough Bread", "category": "Bakery", "price": 4.10, "stock": 9 },
+  { "id": 5, "name": "Croissant", "category": "Bakery", "price": 1.80, "stock": 30 },
+  { "id": 7, "name": "Bananas", "category": "Produce", "price": 0.59, "stock": 80 },
+  { "id": 8, "name": "Apples", "category": "Produce", "price": 0.99, "stock": 60 },
+  { "id": 11, "name": "Chicken Breast", "category": "Meat", "price": 8.90, "stock": 14 },
+  { "id": 14, "name": "Sparkling Water", "category": "Drinks", "price": 1.10, "stock": 50 },
+  { "id": 16, "name": "Coffee Beans", "category": "Drinks", "price": 9.90, "stock": 11 }
+]
